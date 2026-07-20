@@ -19,4 +19,3 @@ This repository contains a collection of 4 distinct projects focusing on the pra
 ### 4. PageRank Network Centrality Analyzer
 * **Core Concept:** Markov Chains & Power Iteration.
 * **Description:** Implements Google's classic PageRank algorithm to compute node importance within a network transition matrix. The script leverages power iteration multiplication combined with a damping factor ($d=0.85$) to reach a stable stationary probability vector.
-* 
